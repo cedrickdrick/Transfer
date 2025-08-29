@@ -25,7 +25,7 @@ function App() {
         <TeamProvider>
           <TransferProvider>
             <Router>
-              <div className="min-h-screen bg-gray-50">
+              <div className="min-h-screen bg-gray-50 text-black">
                 {/* Video Background */}
                 <video className="video-background" autoPlay muted loop playsInline>
                   <source src="/bg.mp4" type="video/mp4" />

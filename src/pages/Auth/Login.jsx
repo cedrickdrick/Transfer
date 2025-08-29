@@ -29,7 +29,7 @@ const Login = () => {
   }
 
   return (
-    <div className="min-h-screen flex items-center justify-center">
+    <div className="min-h-screen flex items-center justify-center bg-black bg-opacity-50">
       <div className="card max-w-md w-full glass-effect">
         <h2 className="text-2xl font-bold text-center text-white mb-6">Login to Player Transfer System</h2>
 
